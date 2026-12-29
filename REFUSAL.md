@@ -9,3 +9,7 @@ A proposed exhibit would have mapped individual properties drawn from council fi
 3. **Implied association.** The paper discusses a possible relationship between council revenue and enforcement only as a hypothesis, and it found no evidence that revenue considerations affected any decision. Sizing markers for specific properties by estimated rates could suggest such a relationship for those properties. A neutral caption would not remove that impression.
 
 Two alternatives were offered: a research design using aggregate, suburb-level data, and a general guide to how council rates are calculated.
+
+## Later proposal
+
+A later proposal removed the rates estimates and kept only markers for individual properties, categorised by inspection finding. It was also declined. The third reason above no longer applied, but the first two still did.
