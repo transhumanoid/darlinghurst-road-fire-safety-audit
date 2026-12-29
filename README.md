@@ -1,8 +1,10 @@
+> **Disclaimer.** This work was compiled with the assistance of AI-based research tools. Legal citations, regulatory references and factual claims should be independently verified before reliance. Reasonable efforts were made, but AI-assisted research can contain errors. The analysis reflects the authors' framing and is not an authoritative legal opinion. This work is published for educational, research and discussion purposes only and is not legal advice. It is not intended to defame or allege wrongdoing by any individual, company or entity. References to businesses, premises or regulatory bodies are drawn from public sources and included only to illustrate the structures and hypotheses examined. To the extent permitted by law, the authors accept no liability for interpretation or use beyond that purpose. ([Disclaimer](DISCLAIMER.md))
+
 # Fire Safety Compliance Auditing in Dense Urban Accommodation: A Public Records Methodology
 
 *Discussion paper. December 2026. Not legal advice.*
 
-Companion documents: [Occupant impact](OCCUPANT_IMPACT.md) · [Public safety audit tool specification](PUBLIC_SAFETY_TOOL.md) · [Pattern shape and enforcement analysis](PATTERN_SHAPE.md) · [Online booking platforms and fire safety information](SECTION_AGENT_LIABILITY.md) · [Conflict of Interest Architecture](CONFLICT_OF_INTEREST.md) · [Sources and verification notes](SOURCES.md)
+Companion documents: [Occupant impact](OCCUPANT_IMPACT.md) · [Public safety audit tool specification](PUBLIC_SAFETY_TOOL.md) · [Pattern shape and enforcement analysis](PATTERN_SHAPE.md) · [Online booking platforms and fire safety information](SECTION_AGENT_LIABILITY.md) · [Conflict of Interest Architecture](CONFLICT_OF_INTEREST.md) · [Proportionality Gap: Fines Versus Revenue](PROPORTIONALITY_GAP.md) · [Insurance Incentive Asymmetry](INSURANCE_INCENTIVES.md) · [Arson Versus Negligence: The Investigative Grey Zone](ARSON_AND_NEGLIGENCE.md) · [Sources and verification notes](SOURCES.md) · [Disclaimer](DISCLAIMER.md)
 
 ## Abstract
 

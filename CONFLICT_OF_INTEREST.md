@@ -49,6 +49,8 @@ As used here, regulatory capture means a situation in which a regulator comes to
 
 The hypothesis would need to be tested against the counterpoints above: most development-related contributions are restricted to infrastructure, application fees are capped, rates generally remain payable by landowners, and rate increases are limited. Possible safeguards for any institutional tension include separating planning and enforcement functions, publishing budget information on development-related revenue, publishing reasons for enforcement decisions, and maintaining declarations of personal interests.
 
+Related analysis: [Proportionality Gap: Fines Versus Revenue](PROPORTIONALITY_GAP.md).
+
 ## References
 
 [^1]: NSW Department of Planning, "What can be funded through section 7.11 and 7.12 contributions". https://www.planning.nsw.gov.au/the-planning-system/infrastructure-contributions/local-infrastructure-contributions-practice-notes/contributions-system-practice-note/what-can-be-funded-through-section-7-11-and-7-12-contributions

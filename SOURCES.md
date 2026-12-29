@@ -94,6 +94,37 @@ See also source 18 for the building owner's maintenance duty.
 64. *Local Government Act 1993* (NSW), s 233A, Oath and affirmation for councillors. https://www.austlii.edu.au/cgi-bin/viewdb/au/legis/nsw/consol_act/lga1993182/s233a.html
 65. NSW Office of Local Government, "Model Code of Conduct for Local Councils in NSW: at a glance guide for elected members". https://www.olg.nsw.gov.au/sites/default/files/2026-03/model-code-of-conduct-for-local-councils-in-nsw-at-a-glance-guide-for-elected-members.pdf
 
+## Penalties, fines and council revenue
+
+66. *Environmental Planning and Assessment Act 1979* (NSW), s 9.52, Maximum penalty—Tier 1. https://www.austlii.edu.au/au/legis/nsw/consol_act/epaaa1979389/s9.52.html
+67. *Environmental Planning and Assessment Act 1979* (NSW), s 9.53, Maximum penalty—Tier 2. https://www.austlii.edu.au/cgi-bin/viewdb/au/legis/nsw/consol_act/epaaa1979389/s9.53.html
+68. *Environmental Planning and Assessment Act 1979* (NSW), s 9.54, Maximum penalty—Tier 3. https://www.austlii.edu.au/au/legis/nsw/consol_act/epaaa1979389/s9.54.html
+69. *Environmental Planning and Assessment Act 1979* (NSW), s 9.58, Penalty notices. https://www.austlii.edu.au/au/legis/nsw/consol_act/epaaa1979389/s9.58.html
+70. Judicial Commission of NSW, *Sentencing Bench Book*, "Fines" (penalty unit value). https://www.judcom.nsw.gov.au/publications/benchbks/sentencing/fines.html
+71. *Fines Act 1996* (NSW), s 8. http://www.austlii.edu.au/cgi-bin/viewdoc/au/legis/nsw/consol_act/fa199669/s8.html
+72. *Fines Act 1996* (NSW), s 121. http://www.austlii.edu.au/cgi-bin/viewdoc/au/legis/nsw/consol_act/fa199669/s121.html
+73. *Fines Act 1996* (NSW), s 122, Payment of share of fine to prosecutor. http://www.austlii.edu.au/cgi-bin/viewdoc/au/legis/nsw/consol_act/fa199669/s122.html
+74. City of Sydney, "2024-25 annual financial statements". https://www.cityofsydney.nsw.gov.au/public-notices/2024-25-annual-financial-statements
+75. Office of Impact Analysis, value of statistical life guidance note, January 2026. https://oia.pmc.gov.au/sites/default/files/2026-02/value-statistical-life-guidance-note.pdf
+
+## Insurance
+
+76. *Insurance Contracts Act 1984* (Cth), compilation in force 8 October 2026, ss 11AB, 13, 20B, 21, 28, 54 and 56. https://www.legislation.gov.au/C2004A02944/2026-10-08/2026-10-08/text/original/pdf
+77. Moneysmart (ASIC), "Choosing home insurance". https://moneysmart.gov.au/home-insurance/choosing-home-insurance
+78. Commentary on a 2026 Supreme Court of Queensland decision concerning an insurer's denial of a fire claim, 20 April 2026 (Carter Newell). https://www.carternewell.com/insights/articles/consumed-by-flames-how-circumstances-proved-what-evidence-could-not-in-pbr-properties-v-chubb/
+
+## Arson, negligence and fire investigation
+
+79. *Crimes Act 1900* (NSW), s 195, Destroying or damaging property. https://www.austlii.edu.au/cgi-bin/viewdoc/au/legis/nsw/consol_act/ca190082/s195.html
+80. *Crimes Act 1900* (NSW), s 196. https://www.austlii.edu.au/cgi-bin/viewdb/au/legis/nsw/consol_act/ca190082/s196.html
+81. *Crimes Act 1900* (NSW), s 197, Dishonestly destroying or damaging property. https://www.austlii.edu.au/au/legis/nsw/consol_act/ca190082/s197.html
+82. Fire and Rescue NSW, "Response and recovery", Fire investigation and research. https://www.fire.nsw.gov.au/page.php?id=9191
+83. NSW Rural Fire Service, "Fire Cause Determination", 26 March 2024. https://www.rfs.nsw.gov.au/resources/publications/doctrine/foundational/fire-cause-determination
+84. NSW Rural Fire Service, Service Standard 3.1.9, "Fire Investigation" (November 2026). https://www.rfs.nsw.gov.au/__data/assets/pdf_file/0007/8917/3.1.9-Fire-Investigation.pdf
+85. NSW Rural Fire Service, "Prevent bush fire arson". https://www.rfs.nsw.gov.au/fire-information/prevent-bush-fire-arson
+86. *Evidence Act 1995* (NSW), s 140, Civil proceedings: standard of proof. https://www.austlii.edu.au/cgi-bin/viewdoc/au/legis/nsw/consol_act/ea199580/s140.html
+87. Supreme Court of NSW, *Annotated Civil Liability Act*, Part 5—Liability of public and other authorities. https://supremecourt.nsw.gov.au/about-us/publications/annotated-civil-liability-act/part-5---liability-of-public-and-other-authorities.html
+
 ## Limits of the register sources
 
 - **ABN Lookup** shows registration details such as ABN status, business type, GST status and trading names. It does not establish who owns a building and does not list shareholders or investors.
@@ -147,3 +178,17 @@ These notes record what was checked when an earlier version of this project was 
 | A 2021 reform restricting political donations by property developers | None identified. A 2021 Act amended rules on donations and expenditure in local government elections, but its recorded long title does not describe restrictions specific to developers; its full text could not be opened for this paper. |
 | ICAC Operation Dasha (2021) | Verified. The findings concerned planning matters at one former council, not fire safety enforcement by the City of Sydney. The media release names individuals; this paper does not. |
 | Link between the December 2025 fire safety decision and developer influence | None found or suggested. |
+
+### Penalties, insurance, arson and negligence
+
+| Item checked | Result |
+| --- | --- |
+| Individual fines up to $1.1 million | Incorrect for the provisions reviewed. Under section 9.52 of the EP&A Act, the Tier 1 maximum is $1 million for an individual and $5 million for a corporation, plus further daily penalties for continuing offences. Tier 1 applies only under specified conditions. |
+| Revenue generated for a council by a single large developer portfolio | Not verified. Only aggregate City of Sydney income is cited. |
+| Recipients of fines | Court fines generally go to the Consolidated Fund. Under section 122 of the Fines Act 1996, a court may direct up to one-half to a non-police prosecutor where the imposing Act makes no provision. |
+| NSW fire insurance claims data for boarding houses and hostels | None identified. |
+| Proportion of fires with an undetermined cause | No data identified. No claim is made that undetermined outcomes are common. |
+| Media-coverage pattern and examples of unresolved fires | Not established; omitted. |
+| Official classification categories for fire causes | A complete official classification was not verified. Only terms used in the cited public sources are described. |
+| An undetermined fire cause shielding owners and councils | Incorrect. Civil claims are decided on the balance of probabilities and may concern maintenance or escape failures. Council liability is separately limited by Part 5 of the Civil Liability Act 2002. |
+| Burden of proving arson in an insurance claim | Described from published legal commentary on a 2026 Queensland decision, in which the insurer asserting a deliberate-act exclusion bore the onus. The judgment itself was not opened. |
