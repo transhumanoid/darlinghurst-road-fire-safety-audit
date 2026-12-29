@@ -21,6 +21,8 @@ The author supplied the following themes, summarised here in neutral language:
 
 These are presented as a summary of reported lived experience. They have not been independently verified, and they should not be read as findings about any building or as statements about how often such experiences occur.
 
+A separate, unverified personal recollection by the author is in [LIVED_EXPERIENCE.md](LIVED_EXPERIENCE.md).
+
 ## Context from published research
 
 Published research supports the general point that noise at night can disturb sleep. A 2022 systematic review and meta-analysis updating the World Health Organization's evidence review found moderate-quality evidence that self-reported high sleep disturbance increased with higher nighttime levels of aircraft, road and railway traffic noise, where survey questions specifically mentioned noise as the source.[^1] That research concerns traffic noise, not fire alarm fault signals, and it does not measure the experiences described above. It is cited only as background.
