@@ -53,6 +53,47 @@ FRNSW inspection reports are available to the public mainly as attachments to co
 
 32. Smith MG et al., "Environmental Noise and Effects on Sleep: An Update to the WHO Systematic Review and Meta-Analysis", *Environmental Health Perspectives* 130(7), 2022. https://pmc.ncbi.nlm.nih.gov/articles/PMC9272916/
 
+## Online booking platforms and consumer law
+
+33. *Property and Stock Agents Act 2002* (NSW), s 3, Definitions. https://www.austlii.edu.au/cgi-bin/viewdb/au/legis/nsw/consol_act/pasaa2002285/s3.html
+34. *Property and Stock Agents Act 2002* (NSW), s 3A, Real estate agent functions. https://www.austlii.edu.au/cgi-bin/viewdoc/au/legis/nsw/consol_act/pasaa2002285/s3a.html
+35. NSW Government, "Short-term rental accommodation". https://www.nsw.gov.au/housing-and-construction/short-term-rental-accommodation
+36. NSW Government, "Letting agent and facilitator obligations for short-term rental accommodation". https://www.nsw.gov.au/housing-and-construction/short-term-rental-accommodation/letting-agent-and-facilitator-obligations
+37. *Competition and Consumer Act 2010* (Cth), Schedule 2, Australian Consumer Law, ss 18, 19, 23–28A, 29, 60 and 64 (compilation in force 27 May 2026). https://www.legislation.gov.au/C2004A00109/2026-05-27/2026-05-27/text/original/epub/OEBPS/document_4/document_4.html
+38. Collins Dictionary of Law, "noscitur a sociis", reproduced by The Free Dictionary. http://legal-dictionary.thefreedictionary.com/Noscitur+a+sociis
+39. Ballentine's Law Dictionary (1916), "Verba non tam intuenda, quam causa et natura rei, ut mens contrahentium ex eis potius quam ex verbis appareat", reproduced by OpenJurist. https://openjurist.org/law-dictionary/ballentines-1916/verba-non-tam-intuenda-quam-causa-et-natura-rei-ut-mens-contrahentium-ex-eis-potius-quam-ex-verbis-appareat
+40. West's Encyclopedia of American Law, "Ipso Facto", reproduced by The Free Dictionary. http://legal-dictionary.thefreedictionary.com/ipso+facto
+41. Wiktionary, "ex proprio vigore". https://en.wiktionary.org/wiki/ex_proprio_vigore
+42. High Court of Australia, judgment summary, *Construction, Forestry, Maritime, Mining and Energy Union v Personnel Contracting Pty Ltd* [2022] HCA 1, 9 February 2022. https://www.hcourt.gov.au/assets/publications/judgment-summaries/2022/hca-1-2022-02-09.pdf
+43. High Court of Australia, judgment summary, *ZG Operations & Anor v Jamsek & Ors* [2022] HCA 2, 9 February 2022. https://www.hcourt.gov.au/assets/publications/judgment-summaries/2022/hca-2-2022-02-09.pdf
+44. NSW Government, "Misleading or deceptive conduct". https://www.nsw.gov.au/legal-and-justice/consumer-rights-and-protection/advertising-product-packaging-and-pricing-laws/misleading-or-deceptive-conduct
+45. ACCC, "False or misleading claims". https://www.accc.gov.au/business/advertising-and-promotions/false-or-misleading-claims
+46. Law and Justice Foundation of NSW, "NSW court judgments and case law". https://lawfoundation.net.au/judgements/
+47. High Court of Australia, judgment summary, *Miller & Associates Insurance Broking Pty Ltd v BMW Australia Finance Limited* [2010] HCA 31, 29 September 2010. https://www.hcourt.gov.au/sites/default/files/assets/publications/judgment-summaries/2010/hca31-2010-09-29.pdf
+48. ACCC, "Unfair contract terms", on the Contracts page. https://www.accc.gov.au/business/selling-products-and-services/contracts
+49. *Legal Profession Uniform Law Australian Solicitors' Conduct Rules 2015*, rr 3.1, 4.1 and 19 (Victorian Bar copy, as at 1 July 2015). https://www.vicbar.com.au/Common/Uploaded%20files/Policies/Solicitor%20Conduct%20Rules.pdf
+50. *Legal Profession Uniform Conduct (Barristers) Rules 2015* (NSW), r 23, Duty to the court. https://www.austlii.edu.au/cgi-bin/viewdb/au/legis/nsw/consol_reg/lpucr2015509/s23.html
+51. NSW Bar Association, generative AI guidelines, quoting Barristers Rules r 24. https://nswbar.asn.au/uploads/pdf-documents/Updated_NSWBA_Gen-AI_Guidelines.pdf
+52. *Legal Profession Uniform Law (NSW)*, s 16, Admission. https://www.austlii.edu.au/cgi-bin/viewdb/au/legis/nsw/consol_act/lpul333/s16.html
+53. Legal Services Council, "About us". https://legalservicescouncil.org.au/about-us.html
+54. Office of the NSW Legal Services Commissioner, home page. https://www.olsc.nsw.gov.au/
+
+See also source 18 for the building owner's maintenance duty.
+
+## Council revenue, political donations and councillor conduct
+
+55. NSW Department of Planning, "What can be funded through section 7.11 and 7.12 contributions". https://www.planning.nsw.gov.au/the-planning-system/infrastructure-contributions/local-infrastructure-contributions-practice-notes/contributions-system-practice-note/what-can-be-funded-through-section-7-11-and-7-12-contributions
+56. NSW Government, schedule of planning and development fees and charges, 2026–27. https://www.planning.nsw.gov.au/sites/default/files/2026-06/schedule-planning-development-fees-charges-2026-27.pdf
+57. *Local Government Act 1993* (NSW), s 560, Who is liable to pay rates? https://www.austlii.edu.au/cgi-bin/viewdb/au/legis/nsw/consol_act/lga1993182/s560.html
+58. Independent Pricing and Regulatory Tribunal (IPART), "The rate peg". https://www.ipart.nsw.gov.au/Home/Industries/Local-Government/For-Ratepayers/The-rate-peg
+59. NSW Independent Commission Against Corruption, media release on the Operation Dasha report, 22 March 2021. https://www.icac.nsw.gov.au/media-centre/media-releases/2021-media-releases/icac-finds-former-canterbury-city-council-councillors-and-senior-staff-corrupt-recommends-tighter-planning-safeguards-in-nsw
+60. NSW Electoral Commission, statement concluding an investigation into donations made to candidates in the lead-up to the 2011 State election, January 2017. https://elections.nsw.gov.au/getmedia/5f64a400-5eae-49c7-a150-122c1947dd78/20170109-statement-liberal-party-candidate-donations.pdf
+61. Human Rights Law Centre, case summary of the 2015 High Court challenge to the NSW political donation laws. https://www.hrlc.org.au/case-summaries/high-court-upholds-validity-of-ban-on-developer-donations-to-political-campaigns/
+62. NSW Electoral Commission, "Register of non-prohibited donors". https://elections.nsw.gov.au/electoral-funding/public-register-and-lists/register-of-non-prohibited-donors
+63. Parliament of NSW, Electoral Legislation Amendment (Local Government Elections) Bill 2021, bill details. https://www.parliament.nsw.gov.au/bills/Pages/bill-details.aspx?pk=3874
+64. *Local Government Act 1993* (NSW), s 233A, Oath and affirmation for councillors. https://www.austlii.edu.au/cgi-bin/viewdb/au/legis/nsw/consol_act/lga1993182/s233a.html
+65. NSW Office of Local Government, "Model Code of Conduct for Local Councils in NSW: at a glance guide for elected members". https://www.olg.nsw.gov.au/sites/default/files/2026-03/model-code-of-conduct-for-local-councils-in-nsw-at-a-glance-guide-for-elected-members.pdf
+
 ## Limits of the register sources
 
 - **ABN Lookup** shows registration details such as ABN status, business type, GST status and trading names. It does not establish who owns a building and does not list shareholders or investors.
@@ -82,3 +123,27 @@ These notes record what was checked when an earlier version of this project was 
 | "Council must prove ongoing risk in a tribunal" | Not established. Appeals concerning orders are merits reviews, and the provisions reviewed do not allocate such a burden. |
 | "Documented risk is legally unactionable until harm occurs" | Incorrect. Regulatory powers and maintenance duties can apply before harm occurs. |
 | Named entities with register identifiers | Not included. The paper refers to no specific property or entity. |
+
+### Online booking platforms
+
+| Item checked | Result |
+| --- | --- |
+| Whether the Property and Stock Agents Act 2002 (NSW) covers booking platforms | Not determined. The definitions depend on acting as agent in defined transactions. Some arrangements could plausibly be covered; no general conclusion that booking platforms are real estate agents was supported. |
+| *Noscitur a sociis* | Verified as a rule for interpreting words in context. It does not deem anyone an agent. |
+| *Verba non tam intuenda, quam causa et natura rei* | Traced as the first part of a longer maxim in a 1916 law dictionary. Not shown to be a rule of modern Australian law. |
+| A general substance-over-form doctrine, or a binding principle specific to booking platforms | Not established. The 2022 High Court employment decisions give weight to the rights and obligations in comprehensive written contracts, while holding that the parties' labels are not conclusive. |
+| ACL sections 23–28 | The unfair contract terms Part is sections 23–28A. The core provisions are sections 23–25. The current Commonwealth compilation was used; a secondary copy of section 23 was found to be out of date and was not cited. |
+| Public availability of a fire safety document as knowledge or liability | Not supported. Silence is generally misleading only where the circumstances create a reasonable expectation of disclosure. |
+| Proposed paramount duty of lawyers and regulators to public safety | No general duty of this kind was identified. The paramount professional duty of lawyers is to the court and the administration of justice. |
+| Oath or affirmation on admission | Verified. The Legal Profession Uniform Law (NSW), section 16, requires an oath or affirmation of office. |
+| Regulator action involving accommodation booking platforms | An ACCC matter concerning hotel price displays on a comparison website appeared in searches. It concerns prices rather than fire safety information, and describing it would name another company, so it was omitted. |
+
+### Conflict of interest
+
+| Item checked | Result |
+| --- | --- |
+| Council revenue as an incentive to avoid enforcement | Treated as a hypothesis. Local infrastructure contributions are restricted to capital costs of infrastructure, development application fees have published maximums, rates are payable by landowners, and rate increases are limited by rate pegging. |
+| Start date of the NSW ban on property developer political donations | Since 14 December 2009. The High Court upheld the ban in 2015. |
+| A 2021 reform restricting political donations by property developers | None identified. A 2021 Act amended rules on donations and expenditure in local government elections, but its recorded long title does not describe restrictions specific to developers; its full text could not be opened for this paper. |
+| ICAC Operation Dasha (2021) | Verified. The findings concerned planning matters at one former council, not fire safety enforcement by the City of Sydney. The media release names individuals; this paper does not. |
+| Link between the December 2025 fire safety decision and developer influence | None found or suggested. |

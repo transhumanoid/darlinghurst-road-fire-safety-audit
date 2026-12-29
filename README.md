@@ -2,7 +2,7 @@
 
 *Discussion paper. December 2026. Not legal advice.*
 
-Companion documents: [Occupant impact](OCCUPANT_IMPACT.md) · [Public safety audit tool specification](PUBLIC_SAFETY_TOOL.md) · [Pattern shape and enforcement analysis](PATTERN_SHAPE.md) · [Sources and verification notes](SOURCES.md)
+Companion documents: [Occupant impact](OCCUPANT_IMPACT.md) · [Public safety audit tool specification](PUBLIC_SAFETY_TOOL.md) · [Pattern shape and enforcement analysis](PATTERN_SHAPE.md) · [Online booking platforms and fire safety information](SECTION_AGENT_LIABILITY.md) · [Conflict of Interest Architecture](CONFLICT_OF_INTEREST.md) · [Sources and verification notes](SOURCES.md)
 
 ## Abstract
 
