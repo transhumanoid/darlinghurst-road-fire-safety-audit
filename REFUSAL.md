@@ -13,3 +13,5 @@ Two alternatives were offered: a research design using aggregate, suburb-level d
 ## Later proposal
 
 A later proposal removed the rates estimates and kept only markers for individual properties, categorised by inspection finding. It was also declined. The third reason above no longer applied, but the first two still did.
+
+A further proposal limited the map to a small area and replaced address labels with generic site identifiers that could be resolved through an appendix. It was declined for the same reasons, because each marker would still identify a single property.
